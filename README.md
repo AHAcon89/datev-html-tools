@@ -16,9 +16,10 @@ hier kostenlos bereitgestellt.
 
 | Tool | Wofür | Schreibt in DATEV? | Datei |
 |---|---|---|---|
-| **Klärungs-Tool** | Gleicht ein Klärungskonto mit den offenen Posten der Kreditoren ab. Buchungen, die sich über Belegfeld 1 ausgleichen, blendet es aus. Markierte Buchungen übergibt es als Storno und Neubuchung im Buchungsstapel. Für die übrigen erstellt es eine Beleganforderung per E-Mail an den Mandanten. | ja, als Buchungsstapel | [`Klaerungs-Tool.html`](tools/klaerungs-tool.html) |
-| **Rechnungsnummern-Prüfung** | Prüft die Rechnungsnummern der Debitoren (Belegfeld 1) auf Fortlaufigkeit. Ergebnis sind zwei Listen: fehlende Nummern und Nummern außerhalb des Schemas. Dazu kommt eine Klärungs-E-Mail an den Mandanten. | nein, nur lesend | [`Rechnungsnummern-Pruefung.html`](tools/rechnungsnummern-pruefung.html) |
-| **Differenzbesteuerung-Umbuchung** | Ermittelt je Vorgang die Marge aus Erlös- und Wareneingangsbuchung. Die Umbuchung auf das umsatzsteuerpflichtige Erlöskonto übergibt es als Buchungsstapel. | ja, als Buchungsstapel | [`Differenzbesteuerung-Umbuchung.html`](tools/differenzbesteuerung-umbuchung.html) |
+| **Klärungs-Tool** | Gleicht ein Klärungskonto mit den offenen Posten der Kreditoren ab. Buchungen, die sich über Belegfeld 1 ausgleichen, blendet es aus. Markierte Buchungen übergibt es als Storno und Neubuchung im Buchungsstapel. Für die übrigen erstellt es eine Beleganforderung per E-Mail an den Mandanten. | ja, als Buchungsstapel | [`klaerungs-tool.html`](tools/klaerungs-tool/klaerungs-tool.html) |
+| **Rechnungsnummern-Prüfung** | Prüft die Rechnungsnummern der Debitoren (Belegfeld 1) auf Fortlaufigkeit. Ergebnis sind zwei Listen: fehlende Nummern und Nummern außerhalb des Schemas. Dazu kommt eine Klärungs-E-Mail an den Mandanten. | nein, nur lesend | [`rechnungsnummern-pruefung.html`](tools/rechnungsnummern-pruefung/rechnungsnummern-pruefung.html) |
+| **Differenzbesteuerung-Umbuchung** | Ermittelt je Vorgang die Marge aus Erlös- und Wareneingangsbuchung. Die Umbuchung auf das umsatzsteuerpflichtige Erlöskonto übergibt es als Buchungsstapel. | ja, als Buchungsstapel | [`differenzbesteuerung-umbuchung.html`](tools/differenzbesteuerung-umbuchung/differenzbesteuerung-umbuchung.html) |
+| **Zahlungsavis-OPOS-Abgleich** | Liest ein Zahlungsavis als PDF und gleicht die Rechnungsnummern mit den offenen Posten der Debitoren oder Kreditoren ab. Die Ausgleichsbuchungen, auch mit Skonto, übergibt es als Buchungsstapel. Positionen ohne offenen Posten bucht es auf ein Auffangkonto. | ja, als Buchungsstapel | [`zahlungsavis.html`](tools/zahlungsavis/zahlungsavis.html) |
 
 ---
 
@@ -44,6 +45,9 @@ hier kostenlos bereitgestellt.
 
 Die Anmeldung an DATEVconnect läuft über Ihre Windows-Sitzung. Benutzername oder Passwort
 geben Sie im Tool nicht ein.
+
+Wie Sie DATEVconnect einrichten und die Adresse anpassen, zeigt dieses Video:
+[DATEVconnect einrichten und Adresse anpassen](https://player.mediadelivery.net/play/580639/cee2ac57-08a7-461d-ae62-c6ada641977d)
 
 ### DATEVconnect-Adresse anpassen
 
@@ -73,6 +77,8 @@ var DATEVCONNECT_BASE = 'http://localhost:58454/datev/api';
   AHA Consulting oder an Dritte.
 - Sie verbinden sich **nur mit DATEVconnect** unter der oben genannten Adresse.
 - Sie laden **keine externen Skripte, Schriften oder Tracker** nach.
+- **PDF-Dateien** (Zahlungsavis-OPOS-Abgleich) liest das Tool nur lokal im Browser. Die Datei verlässt
+  Ihren Rechner nicht.
 - Sie speichern nichts im Browser: keine Cookies, kein lokaler Speicher. Nach dem Neuladen ist
   alles weg.
 - **E-Mails** (Klärungs-Tool, Rechnungsnummern-Prüfung): Das Tool übergibt Empfänger, Betreff und
@@ -113,6 +119,10 @@ Die Tools werden **ohne Support** bereitgestellt:
 
 Sie dürfen die Tools nutzen, verändern und weitergeben, auch kommerziell, solange der
 Lizenz- und Copyright-Hinweis erhalten bleibt.
+
+Ausnahme: Der Zahlungsavis-OPOS-Abgleich enthält pdf.js (Apache License 2.0) und die Schrift
+Figtree (SIL Open Font License 1.1). Diese Teile stehen unter ihren eigenen Lizenzen, siehe
+[README des Tools](tools/zahlungsavis/README.md#eingebettete-fremdkomponenten).
 
 ---
 
