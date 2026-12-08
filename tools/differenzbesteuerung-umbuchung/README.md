@@ -3,7 +3,7 @@
 Ermittelt die Marge je Vorgang für die Differenzbesteuerung und bucht sie auf das
 umsatzsteuerpflichtige Erlöskonto um.
 
-**Datei:** [`differenzbesteuerung-umbuchung.html`](differenzbesteuerung-umbuchung.html) – Datei anklicken, dann *Download raw file*.
+**Download:** [`differenzbesteuerung-umbuchung.html`](https://github.com/AHAcon89/datev-html-tools/releases/latest/download/differenzbesteuerung-umbuchung.html) – lädt die aktuelle Version direkt herunter.
 **Aktuelle Version:** 1.2.2
 **Schreibt in DATEV:** ja, als Buchungsstapel (nicht festgeschrieben)
 

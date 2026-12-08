@@ -3,7 +3,7 @@
 Gleicht ein Klärungskonto mit den offenen Posten der Kreditoren ab und räumt es über einen
 Buchungsstapel auf.
 
-**Datei:** [`klaerungs-tool.html`](klaerungs-tool.html) – Datei anklicken, dann *Download raw file*.
+**Download:** [`klaerungs-tool.html`](https://github.com/AHAcon89/datev-html-tools/releases/latest/download/klaerungs-tool.html) – lädt die aktuelle Version direkt herunter.
 **Aktuelle Version:** 1.4.3
 **Schreibt in DATEV:** ja, als Buchungsstapel
 

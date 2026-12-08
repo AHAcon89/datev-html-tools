@@ -2,7 +2,7 @@
 
 Prüft die Rechnungsnummern der Debitoren auf Fortlaufigkeit.
 
-**Datei:** [`rechnungsnummern-pruefung.html`](rechnungsnummern-pruefung.html) – Datei anklicken, dann *Download raw file*.
+**Download:** [`rechnungsnummern-pruefung.html`](https://github.com/AHAcon89/datev-html-tools/releases/latest/download/rechnungsnummern-pruefung.html) – lädt die aktuelle Version direkt herunter.
 **Aktuelle Version:** 1.2.2
 **Schreibt in DATEV:** nein, nur lesend
 
