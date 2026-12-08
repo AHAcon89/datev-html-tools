@@ -14,12 +14,12 @@ hier kostenlos bereitgestellt.
 
 ## Die Tools
 
-| Tool | Wofür | Schreibt in DATEV? | Datei |
+| Tool | Wofür | Schreibt in DATEV? | Download |
 |---|---|---|---|
-| **Klärungs-Tool** | Gleicht ein Klärungskonto mit den offenen Posten der Kreditoren ab. Buchungen, die sich über Belegfeld 1 ausgleichen, blendet es aus. Markierte Buchungen übergibt es als Storno und Neubuchung im Buchungsstapel. Für die übrigen erstellt es eine Beleganforderung per E-Mail an den Mandanten. | ja, als Buchungsstapel | [`klaerungs-tool.html`](tools/klaerungs-tool/klaerungs-tool.html) |
-| **Rechnungsnummern-Prüfung** | Prüft die Rechnungsnummern der Debitoren (Belegfeld 1) auf Fortlaufigkeit. Ergebnis sind zwei Listen: fehlende Nummern und Nummern außerhalb des Schemas. Dazu kommt eine Klärungs-E-Mail an den Mandanten. | nein, nur lesend | [`rechnungsnummern-pruefung.html`](tools/rechnungsnummern-pruefung/rechnungsnummern-pruefung.html) |
-| **Differenzbesteuerung-Umbuchung** | Ermittelt je Vorgang die Marge aus Erlös- und Wareneingangsbuchung. Die Umbuchung auf das umsatzsteuerpflichtige Erlöskonto übergibt es als Buchungsstapel. | ja, als Buchungsstapel | [`differenzbesteuerung-umbuchung.html`](tools/differenzbesteuerung-umbuchung/differenzbesteuerung-umbuchung.html) |
-| **Zahlungsavis-OPOS-Abgleich** | Liest ein Zahlungsavis als PDF und gleicht die Rechnungsnummern mit den offenen Posten der Debitoren oder Kreditoren ab. Die Ausgleichsbuchungen, auch mit Skonto, übergibt es als Buchungsstapel. Positionen ohne offenen Posten bucht es auf ein Auffangkonto. | ja, als Buchungsstapel | [`zahlungsavis.html`](tools/zahlungsavis/zahlungsavis.html) |
+| **Klärungs-Tool** | Gleicht ein Klärungskonto mit den offenen Posten der Kreditoren ab. Buchungen, die sich über Belegfeld 1 ausgleichen, blendet es aus. Markierte Buchungen übergibt es als Storno und Neubuchung im Buchungsstapel. Für die übrigen erstellt es eine Beleganforderung per E-Mail an den Mandanten. | ja, als Buchungsstapel | [`klaerungs-tool.html`](https://github.com/AHAcon89/datev-html-tools/releases/latest/download/klaerungs-tool.html) |
+| **Rechnungsnummern-Prüfung** | Prüft die Rechnungsnummern der Debitoren (Belegfeld 1) auf Fortlaufigkeit. Ergebnis sind zwei Listen: fehlende Nummern und Nummern außerhalb des Schemas. Dazu kommt eine Klärungs-E-Mail an den Mandanten. | nein, nur lesend | [`rechnungsnummern-pruefung.html`](https://github.com/AHAcon89/datev-html-tools/releases/latest/download/rechnungsnummern-pruefung.html) |
+| **Differenzbesteuerung-Umbuchung** | Ermittelt je Vorgang die Marge aus Erlös- und Wareneingangsbuchung. Die Umbuchung auf das umsatzsteuerpflichtige Erlöskonto übergibt es als Buchungsstapel. | ja, als Buchungsstapel | [`differenzbesteuerung-umbuchung.html`](https://github.com/AHAcon89/datev-html-tools/releases/latest/download/differenzbesteuerung-umbuchung.html) |
+| **Zahlungsavis-OPOS-Abgleich** | Liest ein Zahlungsavis als PDF und gleicht die Rechnungsnummern mit den offenen Posten der Debitoren oder Kreditoren ab. Die Ausgleichsbuchungen, auch mit Skonto, übergibt es als Buchungsstapel. Positionen ohne offenen Posten bucht es auf ein Auffangkonto. | ja, als Buchungsstapel | [`zahlungsavis.html`](https://github.com/AHAcon89/datev-html-tools/releases/latest/download/zahlungsavis.html) |
 
 ---
 
@@ -38,7 +38,8 @@ hier kostenlos bereitgestellt.
 
 ## So benutzen Sie ein Tool
 
-1. Laden Sie die HTML-Datei herunter (Dateiname in der Tabelle oben anklicken, dann *Download raw file*).
+1. Laden Sie die HTML-Datei herunter: In der Tabelle oben auf den Dateinamen klicken. Der Browser lädt
+   immer die aktuelle Version.
 2. Speichern Sie die Datei auf dem Rechner, auf dem DATEV läuft.
 3. Öffnen Sie die Datei per Doppelklick. Sie startet im Browser.
 4. Wählen Sie Mandant und Wirtschaftsjahr und folgen Sie den Schritten im Tool.

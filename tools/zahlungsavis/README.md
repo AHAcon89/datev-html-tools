@@ -3,7 +3,7 @@
 Liest ein Zahlungsavis als PDF, gleicht die Rechnungsnummern mit den offenen Posten der Debitoren
 oder Kreditoren ab und übergibt die Ausgleichsbuchungen als Buchungsstapel an DATEV.
 
-**Datei:** [`zahlungsavis.html`](zahlungsavis.html) – Datei anklicken, dann *Download raw file*.
+**Download:** [`zahlungsavis.html`](https://github.com/AHAcon89/datev-html-tools/releases/latest/download/zahlungsavis.html) – lädt die aktuelle Version direkt herunter.
 **Aktuelle Version:** 2.3.1
 **Schreibt in DATEV:** ja, als Buchungsstapel (nicht festgeschrieben)
 
