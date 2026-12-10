@@ -1,2 +1,10 @@
 .DS_Store
 Thumbs.db
+
+# Vorlagen und Beispielavise im Hauptordner – nur lokal zum Testen, nicht committen
+/*.pdf
+/*.PDF
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
